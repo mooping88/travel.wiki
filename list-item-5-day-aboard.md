@@ -1,3 +1,4 @@
+- retainer
 - เสื้อผ้า 5 ชุด
 - ชุดนอน 1 ชุด
 - เสื้อกันหนาว
@@ -8,3 +9,6 @@
 - Universal plug
 - Powerbank
 - รองเท้าแตะ
+- print passport
+- print travel plan
+- print hotel reservation
