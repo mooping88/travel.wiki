@@ -6,8 +6,11 @@
 - กางเกงว่ายน้ำ
 - แว่นว่ายน้ำ
 - Passport
-- Universal plug
+- Universal adapter
 - Powerbank
+- สายชาร์จ
+- ร่ม
+- หมวก
 - รองเท้าแตะ
 - print passport
 - print travel plan
